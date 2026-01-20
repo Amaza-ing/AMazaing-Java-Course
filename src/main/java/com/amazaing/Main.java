@@ -2,37 +2,47 @@ package com.amazaing;
 
 public class Main {
     static void main() {
-        System.out.println("Hello World");
+        int number = 10;
+        double doubleNumber = 10;
 
-//      PRIMITIVE DATA TYPES
+        System.out.println(number + 5);
+        System.out.println(number - 5);
+        System.out.println(number * 5);
+        System.out.println(number / 3);
+        System.out.println(1.1 + 1.3);
+        System.out.println(doubleNumber / 3);
+        System.out.println(number % 7);
 
-        byte myByte = 100;
-        short myShort = 1000;
-        int myInt = 10000;
-        long myLong = 1_500_000L;
-        float myFloat = 100000f;
-        double myDouble = 100000;
-        boolean myBoolean = false;
-        char myChar = 'a';
+        number++;
+        System.out.println(number);
+        System.out.println(++number);
 
-        System.out.println("myByte: " + myByte);
-        System.out.println("myShort: " + myShort);
-        System.out.println("myInt: " + myInt);
-        System.out.println("myLong: " + myLong);
-        System.out.println("myFloat: " + myFloat);
-        System.out.println("myDouble: " + myDouble);
-        System.out.println("myBoolean: " + myBoolean);
-        System.out.println("myChar: " + myChar);
+        number--;
+        System.out.println(number);
+        System.out.println(--number);
 
-        myInt = 99;
-        System.out.println("myInt: " + myInt);
+        System.out.println((3 + 4) * 5);
 
-        final double PI_VALUE = 3.14;
-        System.out.println("PI: " + PI_VALUE);
+        number = number + 5;
+        System.out.println(number);
 
-//        STRINGS
+        number = 10;
 
-        String myString = "Soy un String";
-        System.out.println("myString: " + myString);
+        number += 5;
+        System.out.println(number);
+        number -= 5;
+        System.out.println(number);
+        number *= 5;
+        System.out.println(number);
+        number /= 5;
+        System.out.println(number);
+
+//        == != > < >= <=
+        System.out.println(number == 10);
+        System.out.println(number != 10);
+        System.out.println(number > 20);
+        System.out.println(number >= 10);
+        System.out.println(number < 20);
+        System.out.println(number < 20);
     }
 }
