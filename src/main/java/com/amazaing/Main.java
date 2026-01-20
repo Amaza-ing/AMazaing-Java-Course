@@ -3,46 +3,29 @@ package com.amazaing;
 public class Main {
     static void main() {
         int number = 10;
-        double doubleNumber = 10;
+        int number2 = 3;
 
-        System.out.println(number + 5);
-        System.out.println(number - 5);
-        System.out.println(number * 5);
-        System.out.println(number / 3);
-        System.out.println(1.1 + 1.3);
-        System.out.println(doubleNumber / 3);
-        System.out.println(number % 7);
+        double result = (double) number / number2;
 
-        number++;
-        System.out.println(number);
-        System.out.println(++number);
+        System.out.println(result);
 
-        number--;
-        System.out.println(number);
-        System.out.println(--number);
+        char letter = 'ñ';
+        int code = (int) letter;
+        System.out.println(code);
 
-        System.out.println((3 + 4) * 5);
+        String text = "30";
+        int userAge = Integer.parseInt(text);
+        System.out.println(userAge);
 
-        number = number + 5;
-        System.out.println(number);
+        String price = "19.99";
+        double productPrice = Double.parseDouble(price);
+        System.out.println(productPrice);
 
-        number = 10;
+        int age = 30;
+        String ageStr = String.valueOf(age);
+        System.out.println(ageStr);
 
-        number += 5;
-        System.out.println(number);
-        number -= 5;
-        System.out.println(number);
-        number *= 5;
-        System.out.println(number);
-        number /= 5;
-        System.out.println(number);
-
-//        == != > < >= <=
-        System.out.println(number == 10);
-        System.out.println(number != 10);
-        System.out.println(number > 20);
-        System.out.println(number >= 10);
-        System.out.println(number < 20);
-        System.out.println(number < 20);
+        String ageString = age + "";
+        System.out.println(ageString);
     }
 }
