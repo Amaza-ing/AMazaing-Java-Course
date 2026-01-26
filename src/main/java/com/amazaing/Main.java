@@ -2,30 +2,48 @@ package com.amazaing;
 
 public class Main {
     static void main() {
-        int number = 10;
-        int number2 = 3;
+//        int score = 95;
+//
+//        if (score >= 90) {
+//            System.out.println("Sobresaliente");
+//        } else if (score >= 80) {
+//            System.out.println("Notable alto");
+//        } else if (score >= 70) {
+//            System.out.println("Notable bajo");
+//        } else if (score >= 50) {
+//            System.out.println("Aprobado");
+//        } else {
+//            System.out.println("Has suspendido!");
+//        }
 
-        double result = (double) number / number2;
+        int age = 20;
+        boolean hasId = true;
 
-        System.out.println(result);
+//        if (age >= 18 && hasId) {
+//            System.out.println("Eres bienvenido");
+//        } else {
+//            System.out.println("No puedes pasar");
+//        }
 
-        char letter = 'ñ';
-        int code = (int) letter;
-        System.out.println(code);
+        boolean isVip = true;
+        boolean hasInvitation = false;
 
-        String text = "30";
-        int userAge = Integer.parseInt(text);
-        System.out.println(userAge);
+//        if (isVip || hasInvitation) {
+//            System.out.println("Puedes Pasar");
+//        }
 
-        String price = "19.99";
-        double productPrice = Double.parseDouble(price);
-        System.out.println(productPrice);
+        boolean isBlocked = false;
 
-        int age = 30;
-        String ageStr = String.valueOf(age);
-        System.out.println(ageStr);
+//        if (!isBlocked) {
+//            System.out.println("Puedes pasar");
+//        }
 
-        String ageString = age + "";
-        System.out.println(ageString);
+        boolean isOlder = age >= 18;
+        boolean isInvited = isVip || hasInvitation;
+        boolean canPass = isOlder && isInvited && !isBlocked;
+
+        if (canPass) {
+            System.out.println("Puedes pasar");
+        }
     }
 }
