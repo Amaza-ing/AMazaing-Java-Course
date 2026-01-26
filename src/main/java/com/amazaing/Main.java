@@ -2,29 +2,23 @@ package com.amazaing;
 
 public class Main {
     static void main() {
-        int option = 5;
+        for (int i = 100; i >= 0; i--) {
+            if (i % 2 == 0) {
+                System.out.println(i);
+            }
+        }
 
-//        switch (option) {
-//            case 1:
-//                System.out.println("Has seleccionado Jugar");
-//                break;
-//            case 2:
-//                System.out.println("Has seleccionado Opciones");
-//                break;
-//            case 3:
-//                System.out.println("Has seleccionado Salir");
-//                break;
-//            default:
-//                System.out.println("Opción no valida");
-//        }
+        int counter = 0;
 
-        String message = switch (option) {
-            case 1 -> "Has Seleccionado Jugar";
-            case 2 -> "Has Seleccionado Opciones";
-            case 3 -> "Has Seleccionado Salir";
-            default -> "Opción no válida";
-        };
+        while(counter <= 100) {
+            System.out.println(counter);
+            counter += 5;
+        }
 
-        System.out.println(message);
+        counter = 0;
+        do {
+            System.out.println(counter);
+            counter++;
+        } while (counter <= 10);
     }
 }
