@@ -2,48 +2,29 @@ package com.amazaing;
 
 public class Main {
     static void main() {
-//        int score = 95;
-//
-//        if (score >= 90) {
-//            System.out.println("Sobresaliente");
-//        } else if (score >= 80) {
-//            System.out.println("Notable alto");
-//        } else if (score >= 70) {
-//            System.out.println("Notable bajo");
-//        } else if (score >= 50) {
-//            System.out.println("Aprobado");
-//        } else {
-//            System.out.println("Has suspendido!");
+        int option = 5;
+
+//        switch (option) {
+//            case 1:
+//                System.out.println("Has seleccionado Jugar");
+//                break;
+//            case 2:
+//                System.out.println("Has seleccionado Opciones");
+//                break;
+//            case 3:
+//                System.out.println("Has seleccionado Salir");
+//                break;
+//            default:
+//                System.out.println("Opción no valida");
 //        }
 
-        int age = 20;
-        boolean hasId = true;
+        String message = switch (option) {
+            case 1 -> "Has Seleccionado Jugar";
+            case 2 -> "Has Seleccionado Opciones";
+            case 3 -> "Has Seleccionado Salir";
+            default -> "Opción no válida";
+        };
 
-//        if (age >= 18 && hasId) {
-//            System.out.println("Eres bienvenido");
-//        } else {
-//            System.out.println("No puedes pasar");
-//        }
-
-        boolean isVip = true;
-        boolean hasInvitation = false;
-
-//        if (isVip || hasInvitation) {
-//            System.out.println("Puedes Pasar");
-//        }
-
-        boolean isBlocked = false;
-
-//        if (!isBlocked) {
-//            System.out.println("Puedes pasar");
-//        }
-
-        boolean isOlder = age >= 18;
-        boolean isInvited = isVip || hasInvitation;
-        boolean canPass = isOlder && isInvited && !isBlocked;
-
-        if (canPass) {
-            System.out.println("Puedes pasar");
-        }
+        System.out.println(message);
     }
 }
