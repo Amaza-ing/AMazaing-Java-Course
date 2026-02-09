@@ -2,20 +2,36 @@ package com.amazaing;
 
 public class Main {
     static void main() {
-        String myString = "Hola!";
+        int result1 = sum(10, 5);
+        System.out.println(result1);
 
-        int number = 1;
+        int result2 = sum(1, 2, 3);
+        System.out.println(result2);
 
-        Integer score = 10;
-        System.out.println(score);
+        double result3 = sum(5.4, 2.2);
+        System.out.println(result3);
 
-        Integer num2 = null;
-        Double myDouble = 10.0;
+        System.out.println(getUserInfo("María", 25));
+        System.out.println(getUserInfo(30, "Alberto"));
+    }
 
-        String text = "50";
-        String text2 = "30.5";
+    public static int sum(int a, int b) {
+        return a + b;
+    }
 
-        Integer textToNum = Integer.parseInt(text);
-        Double textToDouble = Double.parseDouble(text2);
+    public static int sum(int a, int b, int c) {
+        return a + b + c;
+    }
+
+    public static double sum(double a, double b) {
+        return a + b;
+    }
+
+    public static String getUserInfo(String name, int age) {
+        return name + " " + age;
+    }
+
+    public static String getUserInfo(int age, String name) {
+        return age + " " + name;
     }
 }
