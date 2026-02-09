@@ -2,18 +2,20 @@ package com.amazaing;
 
 public class Main {
     static void main() {
-        String address = "Calle Falsa, 123";
+        String myString = "Hola!";
 
-        System.out.println(address);
-        System.out.println(address.length());
-        System.out.println(address.toUpperCase());
-        System.out.println(address.toUpperCase().replace("E", "-"));
+        int number = 1;
 
-        String fruits = String.join("/", "Orange", "Apple", "Mango");
-        System.out.println(fruits);
+        Integer score = 10;
+        System.out.println(score);
 
-        String address2 = "Calle Falsa, 456";
-        if (address2.equals(address)) System.out.println("Son la misma calle");
-        else System.out.println("Son calles distintas");
+        Integer num2 = null;
+        Double myDouble = 10.0;
+
+        String text = "50";
+        String text2 = "30.5";
+
+        Integer textToNum = Integer.parseInt(text);
+        Double textToDouble = Double.parseDouble(text2);
     }
 }
