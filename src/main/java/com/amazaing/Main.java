@@ -1,37 +1,32 @@
 package com.amazaing;
 
+import java.util.Arrays;
+
 public class Main {
     static void main() {
-        int result1 = sum(10, 5);
-        System.out.println(result1);
+        String[] days = {"lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo"};
+        System.out.println(days);
+        System.out.println(Arrays.toString(days));
+        System.out.println(days[0]);
+        System.out.println(days[3]);
+        System.out.println(days.length);
+        System.out.println(days[days.length - 1]);
+//        System.out.println(days[days.length]);  // Array Index Out Of Bounds Exception
 
-        int result2 = sum(1, 2, 3);
-        System.out.println(result2);
+        int subjectsNum = 5;
+        String[] subjects = createSubjectsArray(subjectsNum);
 
-        double result3 = sum(5.4, 2.2);
-        System.out.println(result3);
-
-        System.out.println(getUserInfo("María", 25));
-        System.out.println(getUserInfo(30, "Alberto"));
+        System.out.println(Arrays.toString(subjects));
     }
 
-    public static int sum(int a, int b) {
-        return a + b;
-    }
+    public static String[] createSubjectsArray(int subjectsNum) {
+        String[] subjects = new String[subjectsNum];
+        subjects[0] = "Matemáticas";
+        subjects[1] = "Lengua";
+        subjects[2] = "Historia";
+        subjects[3] = "Biología";
+        subjects[4] = "Química";
 
-    public static int sum(int a, int b, int c) {
-        return a + b + c;
-    }
-
-    public static double sum(double a, double b) {
-        return a + b;
-    }
-
-    public static String getUserInfo(String name, int age) {
-        return name + " " + age;
-    }
-
-    public static String getUserInfo(int age, String name) {
-        return age + " " + name;
+        return subjects;
     }
 }
