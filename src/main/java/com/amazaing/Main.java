@@ -5,28 +5,31 @@ import java.util.Arrays;
 public class Main {
     static void main() {
         String[] days = {"lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo"};
-        System.out.println(days);
-        System.out.println(Arrays.toString(days));
-        System.out.println(days[0]);
-        System.out.println(days[3]);
-        System.out.println(days.length);
-        System.out.println(days[days.length - 1]);
-//        System.out.println(days[days.length]);  // Array Index Out Of Bounds Exception
 
-        int subjectsNum = 5;
-        String[] subjects = createSubjectsArray(subjectsNum);
+//        Bucle for
 
-        System.out.println(Arrays.toString(subjects));
-    }
+        for(int i = 0; i < days.length; i++) {
+            System.out.println(days[i].toUpperCase());
+        }
 
-    public static String[] createSubjectsArray(int subjectsNum) {
-        String[] subjects = new String[subjectsNum];
-        subjects[0] = "Matemáticas";
-        subjects[1] = "Lengua";
-        subjects[2] = "Historia";
-        subjects[3] = "Biología";
-        subjects[4] = "Química";
 
-        return subjects;
+//        Bucle foreach
+
+        for (String day : days) {
+            System.out.println(day);
+        }
+
+        int[] numbers = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10};
+//        numbers[10] = 11;  // Esto no se puede hacer porque nos salimos del array
+
+        int[] newNumbers = new int[numbers.length + 1];
+        System.out.println(Arrays.toString(newNumbers));
+
+        for (int i = 0; i < numbers.length; i++) {
+            newNumbers[i] = numbers[i];
+        }
+        newNumbers[newNumbers.length - 1] = 11;
+
+        System.out.println(Arrays.toString(newNumbers));
     }
 }
