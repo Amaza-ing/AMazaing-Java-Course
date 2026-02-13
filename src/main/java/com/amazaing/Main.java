@@ -6,8 +6,8 @@ public class Main {
         Movie movie1 = new Movie("Harry Potter", 120);
         Movie movie2 = new Movie("El Señor de los Anillos", 300);
 
-        movie1.duration = 100;
-        System.out.println(movie1.title + " " + movie1.duration);
+        movie1.setDuration(-100);
+        System.out.println(movie1.getTitle() + " " + movie1.getDuration());
         System.out.println(movie1);
         System.out.println(movie2);
         movie1.play();

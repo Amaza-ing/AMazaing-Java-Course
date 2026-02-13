@@ -1,11 +1,37 @@
 package com.amazaing;
 
 public class Movie {
-    public String title;
-    public int duration;
+    private String title;
+    private int duration;
 
     public Movie(String title, int duration) {
         this.title = title;
+        this.duration = duration;
+    }
+
+    public String getTitle() {
+        return title;
+    }
+
+    public void setTitle(String title) {
+        if (title == null || title.length() == 0) {
+            System.out.println("El título no puede estar vacío");
+            return;
+        }
+
+        this.title = title;
+    }
+
+    public int getDuration() {
+        return duration;
+    }
+
+    public void setDuration(int duration) {
+        if (duration < 0) {
+            System.out.println("La duración debe ser positivo");
+            return;
+        }
+
         this.duration = duration;
     }
 
