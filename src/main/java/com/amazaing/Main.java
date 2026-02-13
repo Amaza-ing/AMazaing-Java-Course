@@ -1,29 +1,16 @@
 package com.amazaing;
 
-import java.util.ArrayList;
-import java.util.List;
 
 public class Main {
     static void main() {
-        List<String> countries = new ArrayList<>();
-        System.out.println(countries.size());
-        countries.add("España");
-        countries.add("Perú");
-        countries.add("Colombia");
-        System.out.println(countries);
-        System.out.println(countries.size());
-        System.out.println(countries.get(0));
-        countries.set(0, "México");
-        System.out.println(countries);
-        countries.remove(2);
-        System.out.println(countries);
+        Movie movie1 = new Movie("Harry Potter", 120);
+        Movie movie2 = new Movie("El Señor de los Anillos", 300);
 
-        for (String country : countries) {
-            System.out.println(country);
-        }
-
-        for (int i = 0; i < countries.size(); i++) {
-            System.out.println(countries.get(i));
-        }
+        movie1.duration = 100;
+        System.out.println(movie1.title + " " + movie1.duration);
+        System.out.println(movie1);
+        System.out.println(movie2);
+        movie1.play();
+        movie2.play();
     }
 }
