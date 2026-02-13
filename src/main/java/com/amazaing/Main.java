@@ -1,35 +1,29 @@
 package com.amazaing;
 
-import java.util.Arrays;
+import java.util.ArrayList;
+import java.util.List;
 
 public class Main {
     static void main() {
-        String[] days = {"lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo"};
+        List<String> countries = new ArrayList<>();
+        System.out.println(countries.size());
+        countries.add("España");
+        countries.add("Perú");
+        countries.add("Colombia");
+        System.out.println(countries);
+        System.out.println(countries.size());
+        System.out.println(countries.get(0));
+        countries.set(0, "México");
+        System.out.println(countries);
+        countries.remove(2);
+        System.out.println(countries);
 
-//        Bucle for
-
-        for(int i = 0; i < days.length; i++) {
-            System.out.println(days[i].toUpperCase());
+        for (String country : countries) {
+            System.out.println(country);
         }
 
-
-//        Bucle foreach
-
-        for (String day : days) {
-            System.out.println(day);
+        for (int i = 0; i < countries.size(); i++) {
+            System.out.println(countries.get(i));
         }
-
-        int[] numbers = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10};
-//        numbers[10] = 11;  // Esto no se puede hacer porque nos salimos del array
-
-        int[] newNumbers = new int[numbers.length + 1];
-        System.out.println(Arrays.toString(newNumbers));
-
-        for (int i = 0; i < numbers.length; i++) {
-            newNumbers[i] = numbers[i];
-        }
-        newNumbers[newNumbers.length - 1] = 11;
-
-        System.out.println(Arrays.toString(newNumbers));
     }
 }
