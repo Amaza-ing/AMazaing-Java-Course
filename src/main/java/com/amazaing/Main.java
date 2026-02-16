@@ -3,8 +3,13 @@ package com.amazaing;
 
 public class Main {
     static void main() {
+        Movie movie0 = new Movie();
+        System.out.println(movie0);
+
         Movie movie1 = new Movie("Harry Potter", 120);
         Movie movie2 = new Movie("El Señor de los Anillos", 300);
+        Movie movie3 = new Movie("Mad Max");
+
 
         movie1.setDuration(-100);
         System.out.println(movie1.getTitle() + " " + movie1.getDuration());
@@ -12,5 +17,7 @@ public class Main {
         System.out.println(movie2);
         movie1.play();
         movie2.play();
+        System.out.println(movie3);
+        movie3.play();
     }
 }
