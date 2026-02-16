@@ -1,6 +1,10 @@
 package com.amazaing;
 
 
+import java.util.ArrayList;
+import java.util.LinkedList;
+import java.util.List;
+
 public class Main {
     static void main() {
         Movie movie0 = new Movie();
@@ -9,7 +13,6 @@ public class Main {
         Movie movie1 = new Movie("Harry Potter", 120);
         Movie movie2 = new Movie("El Señor de los Anillos", 300);
         Movie movie3 = new Movie("Mad Max");
-
 
         movie1.setDuration(-100);
         System.out.println(movie1.getTitle() + " " + movie1.getDuration());
@@ -22,12 +25,20 @@ public class Main {
 
         Movie.displayAlert();
 
+        HorrorMovie scream = new HorrorMovie("Scream", 80, false);
+        System.out.println(scream);
+        scream.play();
 
-//        MATH class
+        Movie horrorMovie = new HorrorMovie("Horror", 90, true);
 
-        System.out.println(Math.sqrt(64));
-        System.out.println((int) Math.pow(2, 5));
-        System.out.println((int) 3.75);
-        System.out.println((int) Math.ceil(3.75));
+        List<Movie> movieList = new ArrayList<>();
+        movieList.add(horrorMovie);
+        movieList.add(movie1);
+        movieList.add(movie2);
+
+        System.out.println(movieList);
+        for (Movie movie : movieList) {
+            movie.play();
+        }
     }
 }
