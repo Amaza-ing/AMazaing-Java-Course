@@ -19,5 +19,15 @@ public class Main {
         movie2.play();
         System.out.println(movie3);
         movie3.play();
+
+        Movie.displayAlert();
+
+
+//        MATH class
+
+        System.out.println(Math.sqrt(64));
+        System.out.println((int) Math.pow(2, 5));
+        System.out.println((int) 3.75);
+        System.out.println((int) Math.ceil(3.75));
     }
 }

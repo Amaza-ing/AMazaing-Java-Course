@@ -3,6 +3,7 @@ package com.amazaing;
 public class Movie {
     private String title;
     private int duration;
+    private static final String MESSAGE = "Es ilegal piratear esta película";
 
     public Movie() {}
 
@@ -52,5 +53,9 @@ public class Movie {
 
     public void play() {
         System.out.println("Ahora estamos viendo: " + this.title);
+    }
+
+    public static void displayAlert() {
+        System.out.println(MESSAGE);
     }
 }
