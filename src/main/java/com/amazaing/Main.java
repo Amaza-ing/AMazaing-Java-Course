@@ -1,12 +1,18 @@
 package com.amazaing;
 
 
+import com.amazaing.movie.HorrorMovie;
+import com.amazaing.movie.Movie;
+import com.amazaing.player.Player;
+
 import java.util.ArrayList;
-import java.util.LinkedList;
 import java.util.List;
 
 public class Main {
     static void main() {
+
+//      MOVIE
+
         Movie movie0 = new Movie();
         System.out.println(movie0);
 
@@ -40,5 +46,13 @@ public class Main {
         for (Movie movie : movieList) {
             movie.play();
         }
+
+
+//        PLAYER
+
+        Player player = new Player(0.1, 1);
+        System.out.println(player.getVolume());
+        player.showMovieInfo(movie1);
+        player.showMovieInfo(horrorMovie);
     }
 }

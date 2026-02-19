@@ -1,4 +1,4 @@
-package com.amazaing;
+package com.amazaing.movie;
 
 public class HorrorMovie extends Movie {
     private boolean isReallyScary;
