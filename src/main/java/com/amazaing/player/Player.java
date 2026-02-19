@@ -2,7 +2,7 @@ package com.amazaing.player;
 
 import com.amazaing.movie.Movie;
 
-public class Player {
+public abstract class Player {
     private double volume;
     private int currentTrack;
 
@@ -30,4 +30,6 @@ public class Player {
     public void showMovieInfo(Movie movie) {
         System.out.println("Vas a ver " + movie.getTitle());
     }
+
+    public abstract void close();
 }

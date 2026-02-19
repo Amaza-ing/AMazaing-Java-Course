@@ -3,7 +3,10 @@ package com.amazaing;
 
 import com.amazaing.movie.HorrorMovie;
 import com.amazaing.movie.Movie;
+import com.amazaing.player.AndroidPlayer;
+import com.amazaing.player.ApplePlayer;
 import com.amazaing.player.Player;
+import com.amazaing.player.WebPlayer;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -50,9 +53,21 @@ public class Main {
 
 //        PLAYER
 
-        Player player = new Player(0.1, 1);
-        System.out.println(player.getVolume());
-        player.showMovieInfo(movie1);
-        player.showMovieInfo(horrorMovie);
+//        Player player = new Player(0.1, 1); // No se puede instanciar una clase abstracta
+//        System.out.println(player.getVolume());
+//        player.showMovieInfo(movie1);
+//        player.showMovieInfo(horrorMovie);
+
+        WebPlayer webPlayer = new WebPlayer(0.2, 2);
+        webPlayer.close();
+        webPlayer.showMovieInfo(movie1);
+
+        AndroidPlayer androidPlayer = new AndroidPlayer(0.3, 3);
+        androidPlayer.close();
+        androidPlayer.showMovieInfo(movie2);
+
+        ApplePlayer applePlayer = new ApplePlayer(0.4, 4);
+        applePlayer.close();
+        applePlayer.showMovieInfo(movie3);
     }
 }
