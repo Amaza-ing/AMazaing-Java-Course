@@ -65,9 +65,22 @@ public class Main {
         AndroidPlayer androidPlayer = new AndroidPlayer(0.3, 3);
         androidPlayer.close();
         androidPlayer.showMovieInfo(movie2);
+        androidPlayer.play();
+        System.out.println(androidPlayer.share(movie2));
 
         ApplePlayer applePlayer = new ApplePlayer(0.4, 4);
         applePlayer.close();
         applePlayer.showMovieInfo(movie3);
+        applePlayer.play();
+        applePlayer.increaseVolume();
+        applePlayer.increaseVolume();
+        applePlayer.increaseVolume();
+        applePlayer.increaseVolume();
+        applePlayer.increaseVolume();
+        applePlayer.increaseVolume();
+        applePlayer.increaseVolume();
+        System.out.println(applePlayer.getVolume());
+        applePlayer.mute();
+        System.out.println(applePlayer.getVolume());
     }
 }
