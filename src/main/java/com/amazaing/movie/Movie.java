@@ -1,5 +1,7 @@
 package com.amazaing.movie;
 
+import java.util.Objects;
+
 public class Movie {
     private String title;
     private int duration;
@@ -49,6 +51,18 @@ public class Movie {
                 "title='" + this.title + '\'' +
                 ", duration=" + this.duration +
                 '}';
+    }
+
+    @Override
+    public boolean equals(Object o) {
+        if (o == null || getClass() != o.getClass()) return false;
+        Movie movie = (Movie) o;
+        return Objects.equals(title, movie.title);
+    }
+
+    @Override
+    public int hashCode() {
+        return Objects.hash(title, duration);
     }
 
     public void play() {
